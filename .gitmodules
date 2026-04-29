@@ -1,0 +1,6 @@
+[submodule "instapasa-backend"]
+	path = instapasa-backend
+	url = git@github.com:B33pl0p/instapasa-backend.git
+[submodule "instapasa-frontend"]
+	path = instapasa-frontend
+	url = git@github.com:B33pl0p/instapasa-frontend.git
